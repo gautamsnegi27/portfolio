@@ -19,7 +19,7 @@ export function ContactFooter() {
 
   return (
     <footer id="contact" className="border-t border-slate-200 dark:border-slate-800">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-6 lg:px-8">
         <Reveal>
           <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/75 p-6 sm:p-10 shadow-sm">
             <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">

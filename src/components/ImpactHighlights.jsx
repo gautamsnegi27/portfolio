@@ -4,7 +4,7 @@ import { Reveal } from './Reveal';
 
 export function ImpactHighlights() {
   return (
-    <section id="impact" className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+    <section id="impact" className="mx-auto max-w-[1440px] px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
       <Reveal>
         <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">
           <Layers className="h-4 w-4" />
